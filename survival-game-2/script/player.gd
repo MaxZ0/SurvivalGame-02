@@ -44,3 +44,6 @@ func play_anim(dir: Vector2) -> void:
 		anim.play("e-walk")
 	elif dir.x < -0.5:
 		anim.play("w-walk")
+
+func player():
+	pass
